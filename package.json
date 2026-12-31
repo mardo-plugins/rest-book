@@ -1,0 +1,13 @@
+{
+  "name": "mardo.rest-book",
+  "version": "0.9.0",
+  "private": true,
+  "description": "Convert HTTP request books and cURL snippets, share redacted examples, and test recorded responses offline.",
+  "license": "MIT",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "node test/run.mjs && node test/property.test.mjs && node test/edge-cases.test.mjs && node test/workflow-parity.test.mjs && node test/critic-torture.test.mjs && node test/editor-scale.mjs",
+    "test:jsc": "jsc=/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc && \"$jsc\" --watchdog=5000 -m test/run.mjs && \"$jsc\" --watchdog=5000 -m test/property.test.mjs && \"$jsc\" --watchdog=5000 -m test/edge-cases.test.mjs && \"$jsc\" --watchdog=5000 -m test/workflow-parity.test.mjs && \"$jsc\" --watchdog=5000 -m test/critic-torture.test.mjs && \"$jsc\" --watchdog=5000 -m test/editor-scale.mjs"
+  }
+}

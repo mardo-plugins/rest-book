@@ -1,0 +1,76 @@
+{
+  "api": 1,
+  "id": "mardo.rest-book",
+  "name": "REST Book",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Validate HTTP books, chain recorded responses and export redacted cURL, HTTPie, JavaScript, Python and Go examples.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.md",
+    "*.markdown",
+    "*.http",
+    "*.rest",
+    "*.curl"
+  ],
+  "permissions": [
+    "clipboard"
+  ],
+  "commands": [
+    {
+      "id": "curl",
+      "title": "REST Book · Preview cURL"
+    },
+    {
+      "id": "fetch",
+      "title": "REST Book · Preview JavaScript"
+    },
+    {
+      "id": "python",
+      "title": "REST Book · Preview Python"
+    },
+    {
+      "id": "http",
+      "title": "REST Book · Convert to .http"
+    },
+    {
+      "id": "table",
+      "title": "REST Book · Build Markdown API table"
+    },
+    {
+      "id": "check",
+      "title": "REST Book · Check response fixtures"
+    },
+    {
+      "id": "navigate",
+      "title": "REST Book · Go to request…"
+    },
+    {
+      "id": "httpie",
+      "title": "REST Book · Preview HTTPie"
+    },
+    {
+      "id": "go",
+      "title": "REST Book · Preview Go net/http"
+    },
+    {
+      "id": "lint",
+      "title": "REST Book · Validate requests"
+    }
+  ],
+  "settings": [
+    {
+      "id": "redact",
+      "title": "Redact sensitive fields in exports",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "id": "environment",
+      "title": "Variable overrides (JSON object, use non-sensitive values)",
+      "type": "text",
+      "default": "{}"
+    }
+  ]
+}
